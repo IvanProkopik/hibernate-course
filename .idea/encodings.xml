@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/hibernate-course/m01-jdbc-to-hibernate/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m01-jdbc-to-hibernate/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m02-entity-mapping/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m02-entity-mapping/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m03-persistence-context/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m03-persistence-context/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m04-transactions/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m04-transactions/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m05-relationships/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m05-relationships/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m06-fetching/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m06-fetching/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m07-queries/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m07-queries/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m08-inheritance/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m08-inheritance/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m09-locking/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m09-locking/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m10-performance/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m10-performance/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m11-web-jakarta/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m11-web-jakarta/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m12-testing/starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/m12-testing/starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hibernate-course/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="m06-starter" />
+        <module name="m02-starter" />
+        <module name="m05-starter" />
+        <module name="m03-starter" />
+        <module name="m11-starter" />
+        <module name="m08-starter" />
+        <module name="m09-starter" />
+        <module name="m12-starter" />
+        <module name="m10-starter" />
+        <module name="m01-starter" />
+        <module name="m04-starter" />
+        <module name="m07-starter" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
